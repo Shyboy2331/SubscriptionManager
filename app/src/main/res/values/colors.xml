@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2FF</color>
+    <color name="primary_container">#E0E7FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg">#F5F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="input_stroke">#D1D5DB</color>
+    <color name="success">#10B981</color>
+    <color name="success_bg">#D1FAE5</color>
+    <color name="success_text">#047857</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_bg">#FEF3C7</color>
+    <color name="warning_text">#B45309</color>
+    <color name="danger">#EF4444</color>
+    <color name="danger_bg">#FEE2E2</color>
+    <color name="danger_bg_light">#FEF2F2</color>
+    <color name="danger_text">#B91C1C</color>
+    <color name="archived_bg">#E5E7EB</color>
+    <color name="archived_text">#4B5563</color>
+    <color name="chart_1">#4F46E5</color>
+    <color name="chart_2">#0EA5E9</color>
+    <color name="chart_3">#10B981</color>
+    <color name="chart_4">#F59E0B</color>
+    <color name="chart_5">#EF4444</color>
+    <color name="chart_6">#8B5CF6</color>
+</resources>
